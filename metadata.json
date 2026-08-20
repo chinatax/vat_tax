@@ -1,0 +1,6 @@
+{
+  "name": "增值税原理科普漫画",
+  "description": "生动有趣的科普漫画与互动演算，清晰解析增值税『环环抵扣、税负层层转嫁、最终由终端消费者承担』的传递机制与经济学原理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
